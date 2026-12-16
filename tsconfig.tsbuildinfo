@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/mermaidblock.tsx","./src/components/reportview.tsx","./src/services/llmclient.ts","./src/services/modelfetcher.ts","./src/services/repoloader.ts","./src/services/storage.ts","./src/services/symbolextractor.ts"],"version":"5.9.3"}
