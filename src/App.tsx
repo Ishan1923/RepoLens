@@ -243,7 +243,7 @@ export default function App() {
       <div className="app-shell">
         <header className="topbar">
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <img src="/favicon.svg" alt="RepoLens" width={26} height={26} />
+            <img src="./favicon.svg" alt="RepoLens" width={26} height={26} />
             <div>
               <h1 className="brand-title">RepoLens</h1>
               <div className="brand-sub">Codebase Problem Mapper & MindMap • Local-First BYOK</div>
